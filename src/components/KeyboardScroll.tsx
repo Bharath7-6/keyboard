@@ -17,25 +17,46 @@ export default function KeyboardScroll() {
     // Preload Images
     useEffect(() => {
         let loadedCount = 0;
+        let isMounted = true;
 
-        const loadImages = async () => {
-            for (let i = 0; i < frameCount; i++) {
-                const img = new Image();
-                img.src = `/frames/frame_${i}.jpg`;
-                img.onload = () => {
-                    loadedCount++;
-                    setLoadProgress(Math.round((loadedCount / frameCount) * 100));
-                    if (loadedCount === frameCount) {
-                        setImagesLoaded(true);
-                    }
-                };
-                // Handle error gracefully - maybe allow continuation if one fails?
-                // For now, assume good paths.
-                frames[i] = img;
+        const handleLoad = () => {
+            if (!isMounted) return;
+            loadedCount++;
+            setLoadProgress(Math.round((loadedCount / frameCount) * 100));
+            if (loadedCount === frameCount) {
+                setImagesLoaded(true);
             }
         };
 
-        loadImages();
+        const loadImages = async () => {
+            // Safety timeout: forced load after 10 seconds
+            const timeoutId = setTimeout(() => {
+                if (isMounted && loadedCount < frameCount) {
+                    console.warn("Image loading timed out, forcing display.");
+                    setImagesLoaded(true);
+                }
+            }, 10000);
+
+            for (let i = 0; i < frameCount; i++) {
+                const img = new Image();
+                img.src = `/frames/frame_${i}.jpg`;
+                img.onload = handleLoad;
+                img.onerror = () => {
+                    console.error(`Failed to load frame_${i}.jpg`);
+                    handleLoad(); // Count as loaded to avoid hanging
+                };
+                frames[i] = img;
+            }
+
+            return () => clearTimeout(timeoutId);
+        };
+
+        const cleanup = loadImages();
+
+        return () => {
+            isMounted = false;
+            // cleanup if needed (e.g. clear timeout if we returned it)
+        };
     }, []);
 
     // Canvas Drawing Logic
