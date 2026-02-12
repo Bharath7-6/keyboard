@@ -1,0 +1,229 @@
+﻿
+> bharath-keyboard@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : Error: 
+Cannot apply unknown 
+utility class 
+`text-white`. Are 
+you using CSS 
+modules or similar 
+and missing 
+`@reference`? https:/
+/tailwindcss.com/docs
+/functions-and-direct
+ives#reference-direct
+ive
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : 
+NotSpecified: (E    
+rror: Cannot 
+a...renc    
+e-directive:String) 
+[    ], 
+RemoteException
+    + 
+FullyQualifiedError  
+  Id : 
+NativeCommandErr    
+or
+ 
+    [2m[at 
+onInvalidCandidate (C
+:\Users\bk267\OneDriv
+e\Desktop\keyboard we
+b\bharath-keyboard\no
+de_modules\tailwindcs
+s\dist\lib.js:21:1314
+)][0m
+    [2m[at Te (C:\Us
+ers\bk267\OneDrive\De
+sktop\keyboard web\bh
+arath-keyboard\node_m
+odules\tailwindcss\di
+st\lib.js:16:36652)]
+[0m
+    [2m[at C:\Users\
+bk267\OneDrive\Deskto
+p\keyboard web\bharat
+h-keyboard\node_modul
+es\tailwindcss\dist\l
+ib.js:21:355][0m
+    [2m[at Rr (C:\Us
+ers\bk267\OneDrive\De
+sktop\keyboard web\bh
+arath-keyboard\node_m
+odules\tailwindcss\di
+st\lib.js:3:1718)][0
+m
+    [2m[at _ (C:\Use
+rs\bk267\OneDrive\Des
+ktop\keyboard web\bha
+rath-keyboard\node_mo
+dules\tailwindcss\dis
+t\lib.js:3:1377)][0m
+    [2m[at $e (C:\Us
+ers\bk267\OneDrive\De
+sktop\keyboard web\bh
+arath-keyboard\node_m
+odules\tailwindcss\di
+st\lib.js:21:172)][0
+m
+    [2m[at un (C:\Us
+ers\bk267\OneDrive\De
+sktop\keyboard web\bh
+arath-keyboard\node_m
+odules\tailwindcss\di
+st\lib.js:38:294)][0
+m
+    [2m[at process.p
+rocessTicksAndRejecti
+ons (node:internal/pr
+ocess/task_queues:103
+:5)][0m
+    [2m[at async cn 
+(C:\Users\bk267\OneDr
+ive\Desktop\keyboard 
+web\bharath-keyboard\
+node_modules\tailwind
+css\dist\lib.js:38:63
+1)][0m
+    [2m[at async Xr 
+(C:\Users\bk267\OneDr
+ive\Desktop\keyboard 
+web\bharath-keyboard\
+node_modules\@tailwin
+dcss\node\dist\index.
+js:10:3417)][0m
+
+> Build error 
+occurred
+Error: Turbopack 
+build failed with 1 
+errors:
+./src/app/globals.css
+Error evaluating 
+Node.js code
+CssSyntaxError: 
+tailwindcss: C:\Users
+\bk267\OneDrive\Deskt
+op\keyboard web\bhara
+th-keyboard\src\app\g
+lobals.css:1:1: 
+Cannot apply unknown 
+utility class 
+`text-white`. Are 
+you using CSS 
+modules or similar 
+and missing 
+`@reference`? https:/
+/tailwindcss.com/docs
+/functions-and-direct
+ives#reference-direct
+ive
+    at Input.error (n
+ode_modules/postcss/l
+ib/input.js:135:16) [
+C:\Users\bk267\OneDri
+ve\Desktop\keyboard w
+eb\bharath-keyboard\.
+next\build\chunks\nod
+e_modules_fe693df6._.
+js:4651:22]
+    at Root.error (no
+de_modules/postcss/li
+b/node.js:146:32) [C:
+\Users\bk267\OneDrive
+\Desktop\keyboard web
+\bharath-keyboard\.ne
+xt\build\chunks\node_
+modules_fe693df6._.js
+:928:38]
+    [at Object.Once (
+C:\Users\bk267\OneDri
+ve\Desktop\keyboard w
+eb\bharath-keyboard\n
+ode_modules\@tailwind
+css\postcss\dist\inde
+x.js:10:6911)]
+    [at process.proce
+ssTicksAndRejections 
+(node:internal/proces
+s/task_queues:103:5)]
+    at async 
+LazyResult.runAsync (
+node_modules/postcss/
+lib/lazy-result.js:29
+3:11) [C:\Users\bk267
+\OneDrive\Desktop\key
+board web\bharath-key
+board\.next\build\chu
+nks\node_modules_fe69
+3df6._.js:6206:21]
+    at async 
+transform (turbopack:
+///[turbopack-node]/t
+ransforms/postcss.ts:
+70:34) [C:\Users\bk26
+7\OneDrive\Desktop\ke
+yboard web\bharath-ke
+yboard\.next\build\ch
+unks\[root-of-the-ser
+ver]__51225daf._.js:1
+46:36]
+    at async run (tur
+bopack:///[turbopack-
+node]/ipc/evaluate.ts
+:92:23) [C:\Users\bk2
+67\OneDrive\Desktop\k
+eyboard web\bharath-k
+eyboard\.next\build\c
+hunks\[root-of-the-se
+rver]__974941ed._.js:
+443:31]
+
+Import trace:
+  Client Component 
+Browser:
+    ./src/app/globals
+.css [Client 
+Component Browser]
+    
+./src/app/layout.tsx 
+[Server Component]
+
+
+    at async 
+transform (turbopack:
+///[turbopack-node]/t
+ransforms/postcss.ts:
+70:34) [C:\Users\bk26
+7\OneDrive\Desktop\ke
+yboard web\bharath-ke
+yboard\.next\build\ch
+unks\[root-of-the-ser
+ver]__51225daf._.js:1
+46:36])
+    at async run (tur
+bopack:///[turbopack-
+node]/ipc/evaluate.ts
+:92:23) [C:\Users\bk2
+67\OneDrive\Desktop\k
+eyboard web\bharath-k
+eyboard\.next\build\c
+hunks\[root-of-the-se
+rver]__974941ed._.js:
+443:31])
